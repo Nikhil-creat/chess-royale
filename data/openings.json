@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Italian Game",
+  "eco": "C50",
+  "moves": "e4 e5 Nf3 Nc6 Bc4",
+  "text": "Develop quickly, aim the bishop at f7, castle early and prepare the d4 central break.",
+  "style": "attacking"
+ },
+ {
+  "name": "Ruy Lopez",
+  "eco": "C60",
+  "moves": "e4 e5 Nf3 Nc6 Bb5",
+  "text": "Pressure the knight that defends e5, keep long-term central tension and build slowly with c3 and d4.",
+  "style": "positional"
+ },
+ {
+  "name": "Scotch Game",
+  "eco": "C45",
+  "moves": "e4 e5 Nf3 Nc6 d4",
+  "text": "Open the centre immediately to gain space and activate pieces; expect fast tactical play.",
+  "style": "attacking"
+ },
+ {
+  "name": "Sicilian Defence",
+  "eco": "B20",
+  "moves": "e4 c5",
+  "text": "Black fights for the centre asymmetrically, creating imbalance and counterattacking chances on the queenside.",
+  "style": "attacking"
+ },
+ {
+  "name": "French Defence",
+  "eco": "C00",
+  "moves": "e4 e6",
+  "text": "Solid pawn chain with a strong d5 pawn; Black counterattacks White's centre with c5 and f6 while the light bishop stays passive.",
+  "style": "solid"
+ },
+ {
+  "name": "Caro-Kann Defence",
+  "eco": "B10",
+  "moves": "e4 c6",
+  "text": "Rock-solid structure supporting d5 and developing the light bishop outside the pawn chain; favoured for safety and endgames.",
+  "style": "solid"
+ },
+ {
+  "name": "Scandinavian Defence",
+  "eco": "B01",
+  "moves": "e4 d5",
+  "text": "Challenge the e4 pawn at once; Black accepts an early queen sortie in return for simple development.",
+  "style": "solid"
+ },
+ {
+  "name": "Pirc Defence",
+  "eco": "B07",
+  "moves": "e4 d6 d4 Nf6",
+  "text": "Hypermodern setup allowing White a big centre which Black plans to undermine with g6, Bg7 and c5 or e5.",
+  "style": "positional"
+ },
+ {
+  "name": "Queen's Gambit",
+  "eco": "D06",
+  "moves": "d4 d5 c4",
+  "text": "White offers a pawn to deflect Black's centre pawn; take the centre back with e3 and Nf3 if Black accepts.",
+  "style": "positional"
+ },
+ {
+  "name": "London System",
+  "eco": "D02",
+  "moves": "d4 d5 Bf4",
+  "text": "Easy-to-learn setup: develop the bishop before e3, add Nf3, c3 and Bd3, and keep a flexible pyramid pawn structure.",
+  "style": "solid"
+ },
+ {
+  "name": "Dutch Defence",
+  "eco": "A80",
+  "moves": "d4 f5",
+  "text": "Black controls e4 with the f-pawn and plays for a kingside attack, accepting a slightly weakened king position.",
+  "style": "attacking"
+ },
+ {
+  "name": "King's Indian Defence",
+  "eco": "E60",
+  "moves": "d4 Nf6 c4 g6",
+  "text": "Black lets White build a centre, then strikes with e5 or c5 and launches a kingside pawn storm.",
+  "style": "attacking"
+ },
+ {
+  "name": "Nimzo-Indian Defence",
+  "eco": "E20",
+  "moves": "d4 Nf6 c4 e6 Nc3 Bb4",
+  "text": "Pin the c3 knight to fight for e4, often giving up the bishop pair for structural damage to White's pawns.",
+  "style": "positional"
+ },
+ {
+  "name": "English Opening",
+  "eco": "A10",
+  "moves": "c4",
+  "text": "Flank opening controlling d5; transposes easily into many queen-pawn or Sicilian-style structures.",
+  "style": "positional"
+ }
+]

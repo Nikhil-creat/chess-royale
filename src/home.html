@@ -1,0 +1,46 @@
+<section class="hero"><h1>Chess Royale</h1><p>Full-rules chess with an alpha-beta engine, an agentic coach, retrieval over an opening library and a convolutional influence map. Runs offline in your browser.</p></section>
+<section id="play"><div class="wrap">
+ <div class="left"><div id="evalbar" title="Position balance"><div id="evalfill"></div></div><div id="board" role="group" aria-label="Chess board"></div></div>
+ <aside class="panel">
+  <div id="clocks" class="clocks" hidden><span id="cb"></span><span id="cw"></span></div>
+  <div id="status" role="status" aria-live="polite">White to move</div>
+  <div id="vs" class="vs"></div>
+  <div class="cap" id="capw" aria-label="Captured by White"></div><div class="cap" id="capb" aria-label="Captured by Black"></div>
+  <label for="mode">Mode</label><select id="mode"><option value="ai">You (White) vs Engine</option><option value="2p">Two players (offline pass &amp; play)</option></select>
+  <label for="lvl">Engine strength</label><select id="lvl"><option value="1">Novice</option><option value="2" selected>Club</option><option value="3">Master</option></select>
+  <label for="tc">Clock</label><select id="tc"><option value="0">Off</option><option value="180+2">Blitz 3+2</option><option value="600+0">Rapid 10+0</option><option value="900+10">Rapid 15+10</option></select>
+  <label for="theme">Theme</label><select id="theme"><option value="emerald">Emerald</option><option value="midnight">Midnight</option><option value="ivory">Ivory</option></select>
+  <div class="sw"><input type="checkbox" id="rot"><label for="rot" style="margin:0">Rotate board each turn (pass &amp; play)</label></div>
+  <div class="grid"><button class="b p" id="new">New game</button><button class="b" id="undo">Undo</button><button class="b" id="flip">Flip board</button><button class="b" id="pgn">Copy PGN</button><button class="b" id="fen">Copy FEN</button><button class="b" id="inst" hidden>Install app</button></div><div id="stats" class="stats"></div><p class="keys">Keys: U undo, F flip, N new, C coach</p>
+  <div class="sw"><input type="checkbox" id="snd" checked><label for="snd" style="margin:0">Sound</label></div>
+  <div id="moves" aria-label="Move list"></div>
+ </aside>
+
+</div></section>
+<section id="coach" class="sec"><h2>Agentic AI coach</h2>
+<p>The coach is an agent loop: it observes the position, calls tools (threat scan, opening retrieval, convolutional map, search), plans, then advises. Add a free Groq key to get an LLM explanation on top.</p>
+<div class="row"><button class="b p" id="coachbtn">Coach me</button><button class="b" id="heatbtn" aria-pressed="false">CNN heatmap</button></div>
+<p class="legend">Heatmap: gold = White influence, blue = Black influence.</p><label for="gk">Groq API key (optional, kept only in this tab)</label><input id="gk" type="password" autocomplete="off" placeholder="gsk_...">
+<ol id="trace" class="trace"></ol></section>
+<section id="arena" class="sec"><h2>Offline Arena</h2>
+<p>Play with friends on one device, no internet needed. Add 2 to 8 names, create a round-robin, and pass the phone. Results and standings save on this device.</p>
+<div class="row"><input id="names" placeholder="Asha, Ravi, Meena" aria-label="Player names, comma separated" maxlength="160"><button class="b p" id="arenaMake">Create</button></div>
+<div id="matches"></div><table id="tbl" class="tbl"></table><button class="b" id="arenaReset">Reset arena</button></section>
+<section id="train" class="sec"><h2>Training and recommendations</h2>
+<div class="row"><button class="b p" id="puzBtn">New mate-in-1 puzzle</button><button class="b" id="tipBtn" aria-pressed="false">Live move tips</button></div>
+<div id="recs" class="chips"></div>
+<label for="style">Recommend openings for my style</label><select id="style"><option value="attacking">Attacking</option><option value="solid">Solid</option><option value="positional">Positional</option></select>
+<h3 class="sub">Achievements</h3><div id="badges" class="chips" aria-label="Achievements"></div>
+<ul id="orec" class="trace"></ul><p id="lrec" class="open"></p></section>
+<section id="library" class="sec"><h2>Opening library (RAG)</h2>
+<p id="opn" class="open">Play a move to detect the opening.</p>
+<div class="row"><input id="q" placeholder="Ask: solid defence against e4" aria-label="Search openings"><button class="b p" id="qbtn">Search</button></div>
+<ul id="res" class="trace"></ul></section>
+<section class="sec" aria-labelledby="more"><h2 id="more">Learn more</h2><div class="cards">
+<a class="card" href="/openings/"><h3>Openings guide</h3><p>Fourteen openings explained, with ideas, move orders and ECO codes.</p></a>
+<a class="card" href="/how-it-works/"><h3>How it works</h3><p>The engine, agentic coach, retrieval, convolution map and offline design.</p></a>
+<a class="card" href="/about/"><h3>About the creator</h3><p>Nikhil Chary Sriramoju: education, internships, certifications and projects.</p></a>
+<a class="card" href="/privacy/"><h3>Privacy</h3><p>What stays on your device and what is sent to the server.</p></a></div></section>
+<noscript><p class="sec">Chess Royale needs JavaScript to run the game. Please enable it in your browser.</p></noscript>
+<dialog id="promo" aria-label="Choose promotion piece"><p>Promote pawn to</p><div><button data-p="q" aria-label="Queen">♛</button><button data-p="r" aria-label="Rook">♜</button><button data-p="b" aria-label="Bishop">♝</button><button data-p="n" aria-label="Knight">♞</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>

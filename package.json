@@ -1,0 +1,1 @@
+{"name":"chess-royale","version":"5.0.0","private":true,"license":"MIT","type":"module","scripts":{"build":"sh build.sh","check":"node scripts/check.mjs","dev":"node build.mjs && node scripts/serve.mjs","deploy":"npm run build && wrangler pages deploy dist --project-name chess-royale"},"devDependencies":{"esbuild":"^0.24.0","wrangler":"^4"}}
